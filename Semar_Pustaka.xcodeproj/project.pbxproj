@@ -1,0 +1,627 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7E375C6D303F786000AD0AE0 /* SQLite in Frameworks */ = {isa = PBXBuildFile; productRef = 7E375C6C303F786000AD0AE0 /* SQLite */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7E375C28303F73A400AD0AE0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7E375C0D303F73A100AD0AE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7E375C14303F73A100AD0AE0;
+			remoteInfo = Semar_Pustaka;
+		};
+		7E375C32303F73A400AD0AE0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7E375C0D303F73A100AD0AE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7E375C14303F73A100AD0AE0;
+			remoteInfo = Semar_Pustaka;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7E375C15303F73A100AD0AE0 /* Semar_Pustaka.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Semar_Pustaka.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E375C27303F73A400AD0AE0 /* Semar_PustakaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Semar_PustakaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E375C31303F73A400AD0AE0 /* Semar_PustakaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Semar_PustakaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E375C6A303F783300AD0AE0 /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7E375C17303F73A100AD0AE0 /* Semar_Pustaka */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Semar_Pustaka;
+			sourceTree = "<group>";
+		};
+		7E375C2A303F73A400AD0AE0 /* Semar_PustakaTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Semar_PustakaTests;
+			sourceTree = "<group>";
+		};
+		7E375C34303F73A400AD0AE0 /* Semar_PustakaUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Semar_PustakaUITests;
+			sourceTree = "<group>";
+		};
+		7E375C49303F752500AD0AE0 /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7E375C4A303F753500AD0AE0 /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7E375C4B303F753C00AD0AE0 /* Database */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Database;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7E375C12303F73A100AD0AE0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E375C6D303F786000AD0AE0 /* SQLite in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E375C24303F73A400AD0AE0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E375C2E303F73A400AD0AE0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7E375C0C303F73A100AD0AE0 = {
+			isa = PBXGroup;
+			children = (
+				7E375C4B303F753C00AD0AE0 /* Database */,
+				7E375C4A303F753500AD0AE0 /* Models */,
+				7E375C49303F752500AD0AE0 /* Views */,
+				7E375C17303F73A100AD0AE0 /* Semar_Pustaka */,
+				7E375C2A303F73A400AD0AE0 /* Semar_PustakaTests */,
+				7E375C34303F73A400AD0AE0 /* Semar_PustakaUITests */,
+				7E375C69303F783200AD0AE0 /* Frameworks */,
+				7E375C16303F73A100AD0AE0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7E375C16303F73A100AD0AE0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7E375C15303F73A100AD0AE0 /* Semar_Pustaka.app */,
+				7E375C27303F73A400AD0AE0 /* Semar_PustakaTests.xctest */,
+				7E375C31303F73A400AD0AE0 /* Semar_PustakaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7E375C69303F783200AD0AE0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7E375C6A303F783300AD0AE0 /* libsqlite3.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7E375C14303F73A100AD0AE0 /* Semar_Pustaka */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7E375C3B303F73A400AD0AE0 /* Build configuration list for PBXNativeTarget "Semar_Pustaka" */;
+			buildPhases = (
+				7E375C11303F73A100AD0AE0 /* Sources */,
+				7E375C12303F73A100AD0AE0 /* Frameworks */,
+				7E375C13303F73A100AD0AE0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7E375C17303F73A100AD0AE0 /* Semar_Pustaka */,
+				7E375C49303F752500AD0AE0 /* Views */,
+				7E375C4A303F753500AD0AE0 /* Models */,
+				7E375C4B303F753C00AD0AE0 /* Database */,
+			);
+			name = Semar_Pustaka;
+			packageProductDependencies = (
+				7E375C6C303F786000AD0AE0 /* SQLite */,
+			);
+			productName = Semar_Pustaka;
+			productReference = 7E375C15303F73A100AD0AE0 /* Semar_Pustaka.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7E375C26303F73A400AD0AE0 /* Semar_PustakaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7E375C3E303F73A400AD0AE0 /* Build configuration list for PBXNativeTarget "Semar_PustakaTests" */;
+			buildPhases = (
+				7E375C23303F73A400AD0AE0 /* Sources */,
+				7E375C24303F73A400AD0AE0 /* Frameworks */,
+				7E375C25303F73A400AD0AE0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7E375C29303F73A400AD0AE0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7E375C2A303F73A400AD0AE0 /* Semar_PustakaTests */,
+			);
+			name = Semar_PustakaTests;
+			packageProductDependencies = (
+			);
+			productName = Semar_PustakaTests;
+			productReference = 7E375C27303F73A400AD0AE0 /* Semar_PustakaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7E375C30303F73A400AD0AE0 /* Semar_PustakaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7E375C41303F73A400AD0AE0 /* Build configuration list for PBXNativeTarget "Semar_PustakaUITests" */;
+			buildPhases = (
+				7E375C2D303F73A400AD0AE0 /* Sources */,
+				7E375C2E303F73A400AD0AE0 /* Frameworks */,
+				7E375C2F303F73A400AD0AE0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7E375C33303F73A400AD0AE0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7E375C34303F73A400AD0AE0 /* Semar_PustakaUITests */,
+			);
+			name = Semar_PustakaUITests;
+			packageProductDependencies = (
+			);
+			productName = Semar_PustakaUITests;
+			productReference = 7E375C31303F73A400AD0AE0 /* Semar_PustakaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7E375C0D303F73A100AD0AE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					7E375C14303F73A100AD0AE0 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					7E375C26303F73A400AD0AE0 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 7E375C14303F73A100AD0AE0;
+					};
+					7E375C30303F73A400AD0AE0 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 7E375C14303F73A100AD0AE0;
+					};
+				};
+			};
+			buildConfigurationList = 7E375C10303F73A100AD0AE0 /* Build configuration list for PBXProject "Semar_Pustaka" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7E375C0C303F73A100AD0AE0;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7E375C6B303F784400AD0AE0 /* XCRemoteSwiftPackageReference "SQLite" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7E375C16303F73A100AD0AE0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7E375C14303F73A100AD0AE0 /* Semar_Pustaka */,
+				7E375C26303F73A400AD0AE0 /* Semar_PustakaTests */,
+				7E375C30303F73A400AD0AE0 /* Semar_PustakaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7E375C13303F73A100AD0AE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E375C25303F73A400AD0AE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E375C2F303F73A400AD0AE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7E375C11303F73A100AD0AE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E375C23303F73A400AD0AE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E375C2D303F73A400AD0AE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7E375C29303F73A400AD0AE0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7E375C14303F73A100AD0AE0 /* Semar_Pustaka */;
+			targetProxy = 7E375C28303F73A400AD0AE0 /* PBXContainerItemProxy */;
+		};
+		7E375C33303F73A400AD0AE0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7E375C14303F73A100AD0AE0 /* Semar_Pustaka */;
+			targetProxy = 7E375C32303F73A400AD0AE0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7E375C39303F73A400AD0AE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7E375C3A303F73A400AD0AE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		7E375C3C303F73A400AD0AE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "dimitry.Semar-Pustaka";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7E375C3D303F73A400AD0AE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "dimitry.Semar-Pustaka";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7E375C3F303F73A400AD0AE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "dimitry.Semar-PustakaTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Semar_Pustaka.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Semar_Pustaka";
+			};
+			name = Debug;
+		};
+		7E375C40303F73A400AD0AE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "dimitry.Semar-PustakaTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Semar_Pustaka.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Semar_Pustaka";
+			};
+			name = Release;
+		};
+		7E375C42303F73A400AD0AE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "dimitry.Semar-PustakaUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Semar_Pustaka;
+			};
+			name = Debug;
+		};
+		7E375C43303F73A400AD0AE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "dimitry.Semar-PustakaUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Semar_Pustaka;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7E375C10303F73A100AD0AE0 /* Build configuration list for PBXProject "Semar_Pustaka" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E375C39303F73A400AD0AE0 /* Debug */,
+				7E375C3A303F73A400AD0AE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7E375C3B303F73A400AD0AE0 /* Build configuration list for PBXNativeTarget "Semar_Pustaka" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E375C3C303F73A400AD0AE0 /* Debug */,
+				7E375C3D303F73A400AD0AE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7E375C3E303F73A400AD0AE0 /* Build configuration list for PBXNativeTarget "Semar_PustakaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E375C3F303F73A400AD0AE0 /* Debug */,
+				7E375C40303F73A400AD0AE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7E375C41303F73A400AD0AE0 /* Build configuration list for PBXNativeTarget "Semar_PustakaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E375C42303F73A400AD0AE0 /* Debug */,
+				7E375C43303F73A400AD0AE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7E375C6B303F784400AD0AE0 /* XCRemoteSwiftPackageReference "SQLite" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stephencelis/SQLite.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.16.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7E375C6C303F786000AD0AE0 /* SQLite */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7E375C6B303F784400AD0AE0 /* XCRemoteSwiftPackageReference "SQLite" */;
+			productName = SQLite;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7E375C0D303F73A100AD0AE0 /* Project object */;
+}
